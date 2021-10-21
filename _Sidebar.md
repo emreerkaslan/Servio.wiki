@@ -2,4 +2,4 @@
 
 # [Research](https://github.com/emreerkaslan/SWE573/wiki/Research)
 * [Git](https://github.com/emreerkaslan/SWE573/wiki/Git-Documentation) 
-* [Git](https://github.com/emreerkaslan/SWE573/wiki/Wikidata-Research)
+* [Wikidata](https://github.com/emreerkaslan/SWE573/wiki/Wikidata-Research)
