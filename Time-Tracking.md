@@ -6,3 +6,12 @@ This page shows the weekly amount of man-hour spent on specific tasks and proces
 | ------------- | ------------- |
 | Github Research  | 4 hours  |
 | Repository Creation and Arrangement  | 2 hours  |
+
+
+<h2> Week 2 </h2>
+
+| Task  | Time Spent |
+| ------------- | ------------- |
+| Git Arrangement  | 1 hour  |
+| Preliminary Requirements  | 1 hour  |
+| Use Cases  | 1 hour  |
