@@ -6,7 +6,8 @@
 * User accounts should hold email, name, password, services, credits, badge information.
 * There should be a create service section so that authenticated users can create customized services to offer.
 * Creating services section should provide editing on date and time of the service given and other rules of preference so that users giving service can display his/her rules about the service.
-* Customized services should be listed on homepage.
+* Homepage should display customized services and request for non-existent services.
+* There should be a section to create service request so that users can post service descriptions when they can't exactly find what they are looking for.
 * Customized services pages should list all of the details about service and service-giver.
 * User credits should increase by number of hours of any customized service they provide to other users.
 * User credits should decrease by number of hours of any customized service they get from other users.
