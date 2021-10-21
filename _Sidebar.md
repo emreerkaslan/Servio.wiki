@@ -1,6 +1,7 @@
 # :house: [Home](https://github.com/emreerkaslan/SWE573/wiki/Home) 
 
 # 💻 [Project](https://github.com/emreerkaslan/SWE573/wiki/Project)
+* [Requirements](https://github.com/emreerkaslan/SWE573/wiki/Requirements) 
 
 # :mag: [Research](https://github.com/emreerkaslan/SWE573/wiki/Research)
 * [Git](https://github.com/emreerkaslan/SWE573/wiki/Git-Documentation) 
