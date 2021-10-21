@@ -1,6 +1,6 @@
-Welcome to the AdresVer wiki!
+Welcome to the SWE573 Project wiki!
 
-AdresVer is a tenant community website project designed for SWE573 course of Bogazici University.
+SWE573 Project is a community website project designed for SWE573 course of Bogazici University.
 
 You can find all the relevant information about the project inside of wiki pages.
 
