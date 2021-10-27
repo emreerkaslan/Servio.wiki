@@ -1,8 +1,8 @@
 # Preliminary Requirements List
 
-* Any user should be able to see application content by using it.
-* Users should use sign up form to create an account in application.
-* Users should use log in form to use application with their authenticated accounts.
+1. Any user should be able to see application content by using it.
+1. Users should use sign up form to create an account in application.
+1. Users should use log in form to use application with their authenticated accounts.
 * User accounts should hold email, name, password, services, credits, badge information.
 * There should be a create service section so that authenticated users can create customized services to offer.
 * Creating services section should provide editing on date and time of the service given and other rules of preference so that users giving service can display his/her rules about the service.
@@ -22,14 +22,14 @@
 # Requirements Elicitation Question List
 
 * How many users are expected to use the application? 
-* How should users access to application? 
+* How should users access to the application? 
 * What are the limitations of type of services that can be provided in the application? 
 * Who and how many person will be responsible for the moderation of the application? 
 * What is the conflict resolution policy? 
-* What information should be mandatory when signing up? 
+* What information should be mandatory when signing up?
 * What information should be optional when signing up? 
 * What information should be mandatory when creating service? 
-* What information should be optional when creating service ? 
+* What information should be optional when creating service? 
 * What is the maximum number of credits that any user can have? 
 * What is user interface design criteria, is there a specific code of design to apply? 
 * What data should be kept about users and services? 
