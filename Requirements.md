@@ -1,8 +1,15 @@
+# Glossary
+
+1. Application: 
+1. User: User is anybody using the application.
+1. User Profile: User profile is definition of module and data representing online existence of users in the application and holding user specific data.
+1. 
+
 # Preliminary Requirements List
 
-1. Any user should be able to see application content by using it.
-1. Users should use sign up form to create an account in application.
-1. Users should use log in form to use application with their authenticated accounts.
+1. Guest users should be able to see services offered.
+1. Users should be able to  sign up/to create an account in application by providing an email and password.
+1. Users should be able to log in to use application with their authenticated accounts by providing their accounts email and password.
 1. User accounts should hold email, name, password, services, credits, badge information.
 1. There should be a create service section so that authenticated users can create customized services to offer.
 1. Creating services section should provide editing on date and time of the service given and other rules of preference so that users giving service can display his/her rules about the service.
