@@ -3,6 +3,7 @@
 # 💻 [Project](https://github.com/emreerkaslan/SWE573/wiki/Project)
 * [Requirements](https://github.com/emreerkaslan/SWE573/wiki/Requirements) 
 * [Scenarios](https://github.com/emreerkaslan/SWE573/wiki/Scenarios)
+* [Mockups](https://github.com/emreerkaslan/SWE573/wiki/Mockups)
 
 # :mag: [Research](https://github.com/emreerkaslan/SWE573/wiki/Research)
 * [Git](https://github.com/emreerkaslan/SWE573/wiki/Git-Documentation) 
