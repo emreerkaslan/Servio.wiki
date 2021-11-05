@@ -8,7 +8,6 @@
 1. Authentication: Authentication is a process where users provide relevant information to reach their user profiles and use the application with the signature of their user profiles/accounts.
 1. Credit: Credit is a payment unit which can be used to buy application related services or can be earned by giving services. It is also a time unit.
 1. Badge: Badge is a label of ranking automatically assigned to user by the application.
-1. 
 
 # Preliminary Requirements List
 
@@ -55,8 +54,9 @@
 # Requirements List
 
 1. Guest users should be able to see services offered.
-1. Users should be able to  sign up/to create an account in application by providing mandatory information of an email address, a password, a short bio, answers to questions of what the user is good at doing and what the user wants to learn and optional information of location and profile picture.
+1. Users should be able to  sign up/to create an account in application by providing mandatory information of an email address, a password, a short bio, answers to questions of what the user is good at doing and what the user wants to learn and optional information of geolocation and profile picture.
 1. Users should be able to log in to use application with their authenticated accounts by providing their account's registered email address and password.
+1. Users should be able to renew their passwords by providing their registered email addresses so that if they happen to forget their passwords they can recover their user accounts and log in again.
 1. Newly registered users should have the 'Newcomer' badge assigned to them.
 1. Authenticated users should be able to complain services, users, events.
 1. Moderators of the application should be able to remove user accounts, remove services, remove events, cancel service requests, cancel events, monitor complaints.
@@ -76,7 +76,9 @@
 1. Authenticated users should be able to create community events.
 1. Authenticated users should provide a date, a time, location information and optionally maximum number of people who can attend to event.
 1. Authenticated users should be able to see all events and their related date, time, location and quota information.
-1. Users should be able to enroll to community events with a quota by providing 2 credits deposit if they have at least 2 credits.
+1. Users should be able to enroll to community events that are without a quota with no restrictions.
+1. Users should be able to enroll to community events that are with a quota by providing 2 credits deposit if they have at least 2 credits.
 1. Users should get their deposited credits which they deposited for events with quota back after 24 hours of the starting time of the event.
-1. Event creators should be able to cancel deposits of the users who deposited credits to attend events if those users did not attend the event.
+1. Event organizers of events with a quota should be able to block user credit deposits until after 24 hours of the starting time of the event.
+1. Event creators should be able to cancel deposits of the users who deposited credits to attend events if those users did not attend the event until.
 1. Any single authenticated user should be able to provide a maximum of 10 customized services at the same time.
