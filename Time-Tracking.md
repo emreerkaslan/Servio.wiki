@@ -14,4 +14,12 @@ This page shows the weekly amount of man-hour spent on specific tasks and proces
 | ------------- | ------------- |
 | Git Arrangement  | 1 hour  |
 | Preliminary Requirements  | 1 hour  |
-| Use Cases  | 1 hour  |
+| Scenarios  | 1 hour  |
+
+<h2> Week 3 </h2>
+
+| Task  | Time Spent |
+| ------------- | ------------- |
+| Finalize Requirements  | 2 hour  |
+| Create Mockups  | 2 hour  |
+| Create Sequence Diagrams  | 2 hour  |
