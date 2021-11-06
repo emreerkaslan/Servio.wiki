@@ -1,5 +1,3 @@
-# Mockups
-
 Mockups are used to reflect requirements visually and crystallize all of the requirements. Mockups also helps create the sequence diagrams. All of the mockups created for the mobile app are listed here:
 
 1. [Homepage of the Mobile App](https://user-images.githubusercontent.com/67108859/139641599-83242342-85a6-487e-997f-34954d769c7a.png)
