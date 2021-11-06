@@ -9,20 +9,20 @@ She decides that she wants to devote some of her empty time giving free lessons 
 ### Timeline
 
 1. Selin opens the application.
-2. She sees various services offered and events.
-3. She navigates to sign up section.
-4. She signs up by providing required information.
-5. She logs in by providing her account information
-6. She navigates to user profile section and edits her profile.
-7. She creates a Chemistry class service by navigating to service creation.
-8. Other users sends service request with a matching date and time.
-9. Selin accepts service request and sends a message to service taker.
-10. Service taker consents to messaging and they communicate via the application.
-11. Selin gives the chemistry class.
-12. Selin searches for oil painting and finds a matching service which has oil painting in its desription.
-13. Selin sends a request for oil painting service.
-14. Service giver accepts the request.
-15. Selin receives the oil painting class.
+1. She sees various services offered and events.
+1. She navigates to sign up section.
+1. She signs up by providing required information.
+1. She logs in by providing her account information
+1. She navigates to user profile section and edits her profile.
+1. She creates a Chemistry class service by navigating to service creation.
+1. Other users sends service request with a matching date and time.
+1. Selin accepts service request and sends a message to service taker.
+1. Service taker consents to messaging and they communicate via the application.
+1. Selin gives the chemistry class.
+1. Selin searches for oil painting and finds a matching service which has oil painting in its desription.
+1. Selin sends a request for oil painting service.
+1. Service giver accepts the request.
+1. Selin receives the oil painting class.
 
 
 # Scenario 2
@@ -36,21 +36,21 @@ After all she signs up for the application with a little help of daughter. Then 
 ### Timeline
 
 1. Ayşe opens the application.
-2. She sees various services offered and events.
-3. She navigates to sign up section.
-4. She signs up by providing required information.
-5. She logs in by providing her account information
-6. She navigates to user profile section and edits her profile.
-7. Ayşe searches for script writing and finds a matching service which has script writing in its headline.
-8. She creates a Knitting service by navigating to service creation.
-9. Other users sends service request with a matching date and time.
-10. Ayşe accepts service request and service taker sends a message to Ayşe.
-11. Ayşe consents to message and they communicate via the application.
-12. Ayşe gives the chemistry class.
-13. Ayşe gets some credits.
-14. Ayşe sends a request for script writing service.
-15. Service giver accepts the request.
-16. Ayşe receives the script writing class.
+1. She sees various services offered and events.
+1. She navigates to sign up section.
+1. She signs up by providing required information.
+1. She logs in by providing her account information
+1. She navigates to user profile section and edits her profile.
+1. Ayşe searches for script writing and finds a matching service which has script writing in its headline.
+1. She creates a Knitting service by navigating to service creation.
+1. Other users sends service request with a matching date and time.
+1. Ayşe accepts service request and service taker sends a message to Ayşe.
+1. Ayşe consents to message and they communicate via the application.
+1. Ayşe gives the chemistry class.
+1. Ayşe gets some credits.
+1. Ayşe sends a request for script writing service.
+1. Service giver accepts the request.
+1. Ayşe receives the script writing class.
 
 # Scenario 3
 
@@ -63,20 +63,20 @@ Noticing he is more into playing games than getting some kind of service and he 
 ### Timeline
 
 1. Sami opens the application.
-3. He navigates to sign up section.
-4. He signs up by providing required information.
-5. He logs in by providing his account information
-6. He navigates to user profile section and edits his profile.
-8. He creates a Haircutting service by navigating to service creation.
-9. Other users sends service request with a matching date and time.
-10. Sami accepts service request and service taker sends a message to Sami.
-10. Sami consents to message and they communicate via the application.
-11. Sami gives the Haircutting service.
-12. Sami gives other Haircutting services as well.
-13. Sami's credits reach to a maximum.
-14. He navigates to event creation section.
-15. Sami creates Dota 2 event with a quota and publishes it.
-16. Other users see the event on homepage and some of them finds it by searching for games in search section.
-17. Other users marks as attending to the event.
-18. Some of the attendees and other users not marked as attending yet message to Sami about the event.
-19. Sami consents to message some of them and replies back.
+1. He navigates to sign up section.
+1. He signs up by providing required information.
+1. He logs in by providing his account information
+1. He navigates to user profile section and edits his profile.
+1. He creates a Haircutting service by navigating to service creation.
+1. Other users sends service request with a matching date and time.
+1. Sami accepts service request and service taker sends a message to Sami.
+1. Sami consents to message and they communicate via the application.
+1. Sami gives the Haircutting service.
+1. Sami gives other Haircutting services as well.
+1. Sami's credits reach to a maximum.
+1. He navigates to event creation section.
+1. Sami creates Dota 2 event with a quota and publishes it.
+1. Other users see the event on homepage and some of them finds it by searching for games in search section.
+1. Other users marks as attending to the event.
+1. Some of the attendees and other users not marked as attending yet message to Sami about the event.
+1. Sami consents to message some of them and replies back.
