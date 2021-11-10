@@ -62,16 +62,27 @@
 1. Newly registered users should have the 'Newcomer' badge assigned to them.
 1. Authenticated users should be able to complain services, users, events.
 1. Moderators of the application should be able to remove user accounts, remove services, remove events, cancel service requests, cancel events, monitor complaints.
-1. Users should be able to a create customized services through the application.
+1. Users should be able to follow other users.
+1. Users should be able to unfollow users they already follow.
+1. Users should get a notification showing the follower name and information that they are followed when they are followed.
+1. Users should be able to a create customized services through the application by providing a geolocation, a date and time information, the number of credits required for the service given and other rules of preference.
+1. Users should be able to make services recurring on certain times of the week while creating the service.
 1. Users must provide date and time information for the service given and other rules of preference when creating customized services.
 1. Users should be able to post request for service with the description of service, time of the service requested.
+1. Users should be able to apply to fulfill service requests.
+1. Users should be able to accept or decline applications for service requests they created.
 1. Customized services should display all of the details about service and service-giver.
+1. Services must be blocked automatically if its date and time is in the past. 
+1. Service requests must be blocked automatically if its date and time is in the past.
+1. Events must be blocked automatically if its date and time is in the past.
 1. User credits should increase by number of hours of any customized service they provide to other users.
 1. User credits should decrease by number of hours of any customized service they get from other users.
 1. Users with zero credits should be blocked from receiving services until their credits are more than zero.
 1. User with 24 credits should be blocked from giving services.
+1. User credits must be blocked by the amount of credits which the service they applied for requires.
+1. Authenticated user credits must be deposited back if user cancels service request or service is canceled/removed/blocked.
 1. User badges should be calculated according to a ranking system which is based on sum of user total spent and total earned credits.
-1. Users should be able to display services so that users can request service from service givers.
+1. Users should be able to display services so that users can see services and authenticated users can request service from service givers.
 1. Authenticated users should get notifications for the customized services they created when other authenticated users request service.
 1. Authenticated users should be able to see all of the requests other users made for services given and approve or decline whichever requests they want with the condition that requests have no conflict in terms of calendar or credit.
 1. Authenticated users should be able to message each other via application if both parties consent to receiving messages.
@@ -87,3 +98,7 @@
 1. Authenticated users should be able to see list of past services they provided with the details of service-taker, service, date, time, number of credits.
 1. Authenticated users should be able to see list of past events they attended with the details of event-creator, event, date, time, location,  list of attendees, quota if it exists, status of credit deposited if it is an event with a quota.
 1. Authenticated users should be able to search services, other authenticated users and events by keyword.
+1. Authenticated users should be able to evaluate the service they get after the service date and time by selecting a rating and optionally writing a comment.
+1. Authenticated users should be able to edit services after they are created if no other user has applied for it yet.
+1. Authenticated users should be able to edit service requests after they are created if no other user has applied for it yet.
+1. Authenticated users should be able to edit events after they are created if no other user has marked attending to it yet.
