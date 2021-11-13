@@ -80,6 +80,7 @@
 1. Users with zero credits should be blocked from receiving services until their credits are more than zero.
 1. User with 24 credits should be blocked from giving services.
 1. User credits must be blocked by the amount of credits which the service they applied for requires.
+1. User credits must be blocked by the amount of credits which the service request they create has.
 1. Authenticated user credits must be deposited back if user cancels service request or service is canceled/removed/blocked.
 1. User badges should be calculated according to a ranking system which is based on sum of user total spent and total earned credits.
 1. Users should be able to display services so that users can see services and authenticated users can request service from service givers.
