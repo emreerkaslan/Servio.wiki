@@ -60,7 +60,7 @@
 1. Users should be able to log in to use application with their authenticated accounts by providing their account's registered email address and password.
 1. Users should be able to renew their passwords by providing their registered email addresses so that if they happen to forget their passwords they can recover their user accounts and log in again.
 1. Newly registered users should have the 'Newcomer' badge assigned to them.
-1. Newly registered users should have 2 credits by default.
+1. Newly registered users should have 5 credits by default.
 1. Authenticated users should be able to complain services, users, events.
 1. Moderators of the application should be able to remove user accounts, remove services, remove events, cancel service requests, cancel events, monitor complaints.
 1. Users should be able to follow other users.
