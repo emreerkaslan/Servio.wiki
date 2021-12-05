@@ -1,6 +1,6 @@
-Welcome to the SWE573 Project wiki!
+Welcome to the Servio App Project wiki!
 
-SWE573 Project is a community website project designed for SWE573 course of Bogazici University.
+Servio App Project is a community website project designed for SWE573 course of Bogazici University.
 
 You can find all the relevant information about the project inside of wiki pages.
 
