@@ -8,7 +8,7 @@
 
 # :mag: [Research](https://github.com/emreerkaslan/SWE573/wiki/Research)
 * [Git](https://github.com/emreerkaslan/SWE573/wiki/Git-Documentation) 
-* [Wikidata](https://github.com/emreerkaslan/SWE573/wiki/Wikidata-Research)
+* [Wikidata](https://github.com/emreerkaslan/SWE573/wiki/Wikidata)
 * [Docker](https://github.com/emreerkaslan/Servio/wiki/Docker)
 
 # 🕒 [Time Tracking](https://github.com/emreerkaslan/SWE573/wiki/Time-Tracking)
