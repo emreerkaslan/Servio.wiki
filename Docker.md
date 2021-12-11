@@ -28,12 +28,12 @@ Docker provide many advantages so that it is preferred by developers and system 
 
 (Dockerfile for Java Program e.g.)
 
-#base image
-FROM openjdk:8
-COPY ./src/java
-WORKDIR /src/java
-RUN ["javac","JavaExample.java"]
-ENTRYPOINT ["java","JavaExample.java"]
+ #base image
+ FROM openjdk:8
+ COPY ./src/java
+ WORKDIR /src/java
+ RUN ["javac","JavaExample.java"]
+ ENTRYPOINT ["java","JavaExample.java"]
 
 1. Creating a Docker Image:
 docker build -t [repository name]:[tag]
