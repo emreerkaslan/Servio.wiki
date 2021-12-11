@@ -24,28 +24,20 @@ Docker provide many advantages so that it is preferred by developers and system 
 
 # Docker Operations
 
-1. Creating a Dockerfile 
-
-(Dockerfile for Java Program e.g.)
-
- #base image
- FROM openjdk:8
- COPY ./src/java
- WORKDIR /src/java
- RUN ["javac","JavaExample.java"]
- ENTRYPOINT ["java","JavaExample.java"]
+1. Creating a Dockerfile:
+#base image FROM openjdk:8 COPY ./src/java WORKDIR /src/java RUN ["javac","JavaExample.java"] ENTRYPOINT ["java","JavaExample.java" (Dockerfile for Java Program e.g.)
 
 1. Creating a Docker Image:
 docker build -t [repository name]:[tag]
 
-1. Listing Docker Images
+1. Listing Docker Images:
 docker images
 
-1. Creating a Docker Container
+1. Creating a Docker Container:
 docker run [image ID]
 
-1. Monitor Container Details
+1. Monitor Container Details:
 docker ps -a
 
-1. Monitor Running Container Details
+1. Monitor Running Container Details:
 docker ps -q
