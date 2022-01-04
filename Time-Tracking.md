@@ -1,4 +1,4 @@
-This page shows the weekly amount of man-hour spent on specific tasks and processes related to design, development and deployment of AdresVer Project.
+This page shows the weekly amount of man-hour spent on specific tasks and processes related to design of Servio Project.
 
 <h2> Week 1 </h2>
 
